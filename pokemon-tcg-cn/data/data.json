@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-11-25 15:17:23",
-    "generated_date": "2026-11-25",
+    "generated_at": "2026-12-03 13:35:14",
+    "generated_date": "2026-12-03",
     "timezone": "Asia/Shanghai",
     "sources": [
       {
@@ -23,6 +23,24 @@
     ]
   },
   "products": [
+    {
+      "name": "宝可梦集换式卡牌游戏 朱&紫 璀璨晶耀 皮卡丘专属礼盒",
+      "category": "礼盒套装",
+      "release_raw": "2026年12月4日10时起",
+      "release_date": "2026-12-04",
+      "release_ts": 1796313600,
+      "price": "999元",
+      "content": "1. 皮卡丘ex特别插画闪卡 1张\n2. 利刃猛醒 补充包（20张） 3包\n3. 璀璨诡幻 补充包（20张） 3包\n4. 星彩晶璃 补充包（20张） 3包\n5. 太晶盛聚 补充包（10张） 3包\n6. 共逐荣光 补充包（20张） 3包\n7. 黑雷奔流 补充包（20张） 3包\n8. 白焰迸涌 补充包（20张） 3包\n9. 璀璨晶耀主题艺术卡套（64张） 1套\n10. 璀璨晶耀主题卡组收纳盒（含2块隔板） 1个\n11. 璀璨晶耀主题 卡牌展示框 1个",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [
+        "卡套",
+        "收纳盒",
+        "展示框"
+      ],
+      "image": "assets/img/product_dc68cffb266b5bc0.webp",
+      "url": "https://www.pokemon.cn/tcg/product/22846.html",
+      "release_status": "upcoming"
+    },
     {
       "name": "补充包 黑雷奔流",
       "category": "补充包",
@@ -157,6 +175,20 @@
       ],
       "image": "assets/img/product_88e1c90424c52655.webp",
       "url": "https://www.pokemon.cn/tcg/product/23021.html",
+      "release_status": "released"
+    },
+    {
+      "name": "宝可梦收藏卡册 Pokémon宝石包 VOL.7 可达鸭",
+      "category": "周边道具",
+      "release_raw": "2026年11月6日10时起",
+      "release_date": "2026-11-06",
+      "release_ts": 1793894400,
+      "price": "15元",
+      "content": "宝可梦收藏卡册1本（每页1格，共30格）",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [],
+      "image": "assets/img/product_d9ef25b13612b79d.webp",
+      "url": "https://www.pokemon.cn/tcg/product/24281.html",
       "release_status": "released"
     },
     {
@@ -348,22 +380,6 @@
       "release_status": "released"
     },
     {
-      "name": "30周年庆典 硬币套装",
-      "category": "礼盒套装",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "68元",
-      "content": "1. 30周年庆典 补充包（6张） 3包\n2. 主题硬币 2枚\n※主题硬币共30种图案，每种图案的硬币有4种款式。其中3种为普通款，1种为隐藏款，每种内容相同，仅加工方式不同。3种普通款等比生产，普通款与隐藏款的生产配比为99:1。",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "硬币"
-      ],
-      "image": "assets/img/product_a5dcdd0b8ff35165.webp",
-      "url": "",
-      "release_status": "released"
-    },
-    {
       "name": "宝可梦艺术卡套 30周年庆典",
       "category": "周边道具",
       "release_raw": "2026年9月16日10时起",
@@ -425,20 +441,6 @@
       ],
       "image": "assets/img/product_49cc8731af9e6be8.webp",
       "url": "https://www.pokemon.cn/tcg/product/21608.html",
-      "release_status": "released"
-    },
-    {
-      "name": "宝可梦收藏卡册 30周年庆典",
-      "category": "周边道具",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "180元",
-      "content": "收藏卡册 1本",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [],
-      "image": "assets/img/product_338000f7710cff7d.webp",
-      "url": "",
       "release_status": "released"
     }
   ],
@@ -689,15 +691,59 @@
   ],
   "events": [
     {
+      "title": "“2026宝可梦卡牌福州超级赛”即将开启",
+      "url": "https://www.pokemon.cn/tcg/event/24975.html",
+      "image": "assets/img/card_35d35a08c80c6396.webp",
+      "category_raw": "Event",
+      "date": "2026-12-02",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "summary": "现场排队报名（随机抽选）：12:30~13:30 签到（优先入场资格获得者）：12:30~13:30 ※预计13:30将进行随机抽选抽号，同时现场排队变为先到先得。优先入场资格获得者若未在此前完成签到，即视为放弃该资格，当日后续仅能通过排队的方式入场参与。",
+      "status": "即将开始"
+    },
+    {
+      "title": "一起欢庆吧！特典卡“庆祝开场乐”兑换开启",
+      "url": "https://www.pokemon.cn/tcg/event/24951.html",
+      "image": "assets/img/card_5ef6b8a411bd17ce.webp",
+      "category_raw": "Event",
+      "date": "2026-11-27",
+      "start_date": "2026-01-01",
+      "end_date": "2027-03-31",
+      "summary": "为答谢各位训练家在2026年对宝可梦卡牌对战活动的支持，我们将为满足条件的训练家发放特典卡“庆祝开场乐”，共同庆祝宝可梦30周年！ 满足以下条件的训练家，可获得特典卡“庆祝开场乐”兑换券1张，可用于兑换特典卡“庆祝开场乐”。 兑换券将通过“宝可梦卡牌会员”小程序发放。",
+      "status": "进行中"
+    },
+    {
+      "title": "“2026宝可梦卡牌福州超级赛”购物站相关说明",
+      "url": "https://www.pokemon.cn/tcg/event/24947.html",
+      "image": "assets/img/card_35d35a08c80c6396.webp",
+      "category_raw": "Event",
+      "date": "2026-11-27",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "summary": "在本次超级赛购物站现场购买卡牌商品满500元，将有机会获赠“2026宝可梦卡牌福州超级赛活动用橡胶对战卡垫”1张。赠品凭小票兑换，共1500张，先到先得，兑完为止。 所有获得主会场优先入场资格的训练家，将同时获得优先兑换赠品的权利。 兑换地点：会场卡垫兑换区",
+      "status": "即将开始"
+    },
+    {
+      "title": "“2026宝可梦卡牌福州超级赛”场外活动",
+      "url": "https://www.pokemon.cn/tcg/event/24934.html",
+      "image": "assets/img/card_35d35a08c80c6396.webp",
+      "category_raw": "Event",
+      "date": "2026-11-26",
+      "start_date": "",
+      "end_date": "",
+      "summary": "“2026宝可梦卡牌福州超级赛”（以下简称“福州超级赛”）各组别线上报名的抽选结果已通过小程序通知，请训练家注意查看。 未获得公开组预赛优先入场资格的训练家，也可以在活动当天通过排队获得入场参加活动的机会。 少年组及儿童组将在举办当日开放现场补录名额。现场补录将采取随机抽选的方式，通过“宝可梦卡牌会…",
+      "status": "近期公告"
+    },
+    {
       "title": "宝可梦30周年上海盛典卡牌赛事即将开启！",
       "url": "https://www.pokemon.cn/tcg/event/24869.html",
       "image": "assets/img/card_20a40d786f1f6612.webp",
       "category_raw": "Event",
       "date": "2026-11-24",
       "start_date": "2026-11-26",
-      "end_date": "2026-12-27",
+      "end_date": "2027-01-31",
       "summary": "事前报名为随机抽选制。 2026年11月26日起 ，训练家可通过“我的”→“排位赛”查看并参与当前赛程中每场活动的随机抽选。活动报名截止后，将随机抽取训练家获得活动优先入场资格。获得活动优先入场资格的训练家需在活动当天到店至工作人员处扫码核销。 当日报名为随机抽选+先到先得。",
-      "status": "即将开始"
+      "status": "进行中"
     },
     {
       "title": "“2026宝可梦卡牌福州超级赛”赛事详情及报名开启",
@@ -766,17 +812,6 @@
       "status": "进行中"
     },
     {
-      "title": "有什么潜藏在黑夜之中！鬼斯神秘夜来临！",
-      "url": "https://www.pokemon.cn/tcg/event/24391.html",
-      "image": "assets/img/card_4ac822d4706e0aef.webp",
-      "category_raw": "Event",
-      "date": "2026-10-21",
-      "start_date": "2026-10-24",
-      "end_date": "2026-11-25",
-      "summary": "特别活动“鬼斯神秘夜”将于2026年10月26日—11月25日限时登场。参与活动即有机会获得特典卡“鬼斯”一张。通过热闹的卡牌对战，吸引潜藏在黑夜中的鬼斯们吧。 冠军奖：冠军可获得1张特典卡“鬼斯”。 神秘奖：每场比赛结束，每满8位训练家，未获得冠军的训练家可参与抽奖，抽出1位获得特典卡“鬼斯”1张…",
-      "status": "进行中"
-    },
-    {
       "title": "“盖诺赛克特”纪念徽章蓄势登场！",
       "url": "https://www.pokemon.cn/tcg/campaign/24347.html",
       "image": "assets/img/card_d30abfe3e5b5c718.webp",
@@ -818,17 +853,6 @@
       "start_date": "2026-10-16",
       "end_date": "2026-12-15",
       "summary": "· 每场比赛第一名的训练家将获得奖赏包1包和嗨皮包3包。 · 获得第二名的训练家将获得嗨皮包2包。 · 获得第三名和第四名的训练家将获得嗨皮包1包。",
-      "status": "进行中"
-    },
-    {
-      "title": "椰林相聚，快乐同行，阿罗拉欢庆赛即将开启！",
-      "url": "https://www.pokemon.cn/tcg/24007.html",
-      "image": "assets/img/card_a5b6d9e74515a51e.webp",
-      "category_raw": "Event",
-      "date": "2026-09-24",
-      "start_date": "2026-09-27",
-      "end_date": "2026-11-30",
-      "summary": "9/30–11/30 在官方卡牌道馆举办的 3 人团队赛（开放赛制）：先组建「阿罗拉欢庆小队」，参与即有机会获得全新特典卡「阿罗拉 椰蛋树」。",
       "status": "进行中"
     },
     {
@@ -1421,6 +1445,13 @@
       }
     ],
     "news": [
+      {
+        "title": "“宝可梦官方卡牌道馆-珠海”即将与大家见面",
+        "url": "https://www.pokemon.cn/tcg/campaign/24968.html",
+        "image": "assets/img/card_b6d9d80157ec83e1.webp",
+        "category_raw": "Campaign",
+        "date": "2026-12-02"
+      },
       {
         "title": "“宝可梦官方卡牌道馆-佛山”即将与大家见面",
         "url": "https://www.pokemon.cn/tcg/campaign/24701.html",
@@ -2271,11 +2302,7 @@
         "url": "https://www.pokemon.cn/tcg/other/23520.html",
         "image": "assets/img/card_52d5451d34de845d.webp",
         "category_raw": "Other",
-        "date": "2026-08-24",
-        "start_date": "2026-08-24",
-        "end_date": "2026-09-16",
-        "summary": "2026-08-24 亲爱的宝可梦训练家： 非常感谢您一直以来对宝可梦集换式卡牌游戏的喜爱及支持。",
-        "status": "待定"
+        "date": "2026-08-24"
       }
     ]
   }
