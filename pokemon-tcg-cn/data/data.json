@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-03 13:35:14",
-    "generated_date": "2026-12-03",
+    "generated_at": "2026-12-09 15:21:42",
+    "generated_date": "2026-12-09",
     "timezone": "Asia/Shanghai",
     "sources": [
       {
@@ -39,7 +39,7 @@
       ],
       "image": "assets/img/product_dc68cffb266b5bc0.webp",
       "url": "https://www.pokemon.cn/tcg/product/22846.html",
-      "release_status": "upcoming"
+      "release_status": "released"
     },
     {
       "name": "补充包 黑雷奔流",
@@ -472,6 +472,13 @@
   ],
   "product_news": [
     {
+      "title": "超越极限，划破长空！宝可梦卡牌全新补充包商品“超群划空”即将发售",
+      "url": "https://www.pokemon.cn/tcg/product/24995.html",
+      "image": "assets/img/card_7e2fe8e1e184da42.webp",
+      "category_raw": "Product",
+      "date": "2026-12-06"
+    },
+    {
       "title": "皮卡璀璨，闪耀相伴！“璀璨晶耀 皮卡丘专属礼盒”即将发售！",
       "url": "https://www.pokemon.cn/tcg/product/22846.html",
       "image": "assets/img/card_3ade16cadb772b52.webp",
@@ -691,17 +698,6 @@
   ],
   "events": [
     {
-      "title": "“2026宝可梦卡牌福州超级赛”即将开启",
-      "url": "https://www.pokemon.cn/tcg/event/24975.html",
-      "image": "assets/img/card_35d35a08c80c6396.webp",
-      "category_raw": "Event",
-      "date": "2026-12-02",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-06",
-      "summary": "现场排队报名（随机抽选）：12:30~13:30 签到（优先入场资格获得者）：12:30~13:30 ※预计13:30将进行随机抽选抽号，同时现场排队变为先到先得。优先入场资格获得者若未在此前完成签到，即视为放弃该资格，当日后续仅能通过排队的方式入场参与。",
-      "status": "即将开始"
-    },
-    {
       "title": "一起欢庆吧！特典卡“庆祝开场乐”兑换开启",
       "url": "https://www.pokemon.cn/tcg/event/24951.html",
       "image": "assets/img/card_5ef6b8a411bd17ce.webp",
@@ -711,17 +707,6 @@
       "end_date": "2027-03-31",
       "summary": "为答谢各位训练家在2026年对宝可梦卡牌对战活动的支持，我们将为满足条件的训练家发放特典卡“庆祝开场乐”，共同庆祝宝可梦30周年！ 满足以下条件的训练家，可获得特典卡“庆祝开场乐”兑换券1张，可用于兑换特典卡“庆祝开场乐”。 兑换券将通过“宝可梦卡牌会员”小程序发放。",
       "status": "进行中"
-    },
-    {
-      "title": "“2026宝可梦卡牌福州超级赛”购物站相关说明",
-      "url": "https://www.pokemon.cn/tcg/event/24947.html",
-      "image": "assets/img/card_35d35a08c80c6396.webp",
-      "category_raw": "Event",
-      "date": "2026-11-27",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "summary": "在本次超级赛购物站现场购买卡牌商品满500元，将有机会获赠“2026宝可梦卡牌福州超级赛活动用橡胶对战卡垫”1张。赠品凭小票兑换，共1500张，先到先得，兑完为止。 所有获得主会场优先入场资格的训练家，将同时获得优先兑换赠品的权利。 兑换地点：会场卡垫兑换区",
-      "status": "即将开始"
     },
     {
       "title": "“2026宝可梦卡牌福州超级赛”场外活动",
@@ -743,17 +728,6 @@
       "start_date": "2026-11-26",
       "end_date": "2027-01-31",
       "summary": "事前报名为随机抽选制。 2026年11月26日起 ，训练家可通过“我的”→“排位赛”查看并参与当前赛程中每场活动的随机抽选。活动报名截止后，将随机抽取训练家获得活动优先入场资格。获得活动优先入场资格的训练家需在活动当天到店至工作人员处扫码核销。 当日报名为随机抽选+先到先得。",
-      "status": "进行中"
-    },
-    {
-      "title": "“2026宝可梦卡牌福州超级赛”赛事详情及报名开启",
-      "url": "https://www.pokemon.cn/tcg/event/24745.html",
-      "image": "assets/img/card_35d35a08c80c6396.webp",
-      "category_raw": "Event",
-      "date": "2026-11-18",
-      "start_date": "2018-12-06",
-      "end_date": "2026-12-06",
-      "summary": "※未满16周岁且尚未申请领取居民身份证的训练家，可使用居民户口簿。 1. 排位赛优先入场资格提前线上报名（随机抽选） 训练家可通过微信小程序“宝可梦卡牌会员”进行排位赛优先入场资格的线上报名。获得优先入场资格的训练家需在每场活动的规定时间内完成签到入场。",
       "status": "进行中"
     },
     {
@@ -809,28 +783,6 @@
       "start_date": "2026-10-24",
       "end_date": "2026-12-20",
       "summary": "未获得公开组预赛优先入场资格的战队，也可以在活动当天通过现场排队获得入场参加活动的机会。 少年组及儿童组事前抽选未中选的训练家，也可以在活动当天参与现场补录。 核销（优先入场资格获得战队队长）：10:00～11:00 现场排队报名（随机抽选）：10:00～11:00",
-      "status": "进行中"
-    },
-    {
-      "title": "“盖诺赛克特”纪念徽章蓄势登场！",
-      "url": "https://www.pokemon.cn/tcg/campaign/24347.html",
-      "image": "assets/img/card_d30abfe3e5b5c718.webp",
-      "category_raw": "Campaign",
-      "date": "2026-10-20",
-      "start_date": "2026-11-07",
-      "end_date": "2026-12-06",
-      "summary": "“月亮伊布”纪念徽章领取活动正在进行，满足条件的训练家可前往指定道馆免费领取。 同时，“盖诺赛克特”纪念徽章领取活动也即将登场！快参与道馆活动，领取这个精美的纪念徽章吧！ “盖诺赛克特”纪念徽章领取活动介绍",
-      "status": "进行中"
-    },
-    {
-      "title": "“盖诺赛克特”纪念磁吸贴领取活动登场，记录属于你的活动时光！",
-      "url": "https://www.pokemon.cn/tcg/campaign/24350.html",
-      "image": "assets/img/card_85a09f9d74489f19.webp",
-      "category_raw": "Campaign",
-      "date": "2026-10-20",
-      "start_date": "2026-11-07",
-      "end_date": "2026-12-06",
-      "summary": "“盖诺赛克特”纪念磁吸贴领取活动即将登场。领取纪念磁吸贴，记录属于你的活动时光吧！后续新活动信息也将在官方平台发布，请训练家们关注官方信息，期待训练家们的参与！ “盖诺赛克特”纪念磁吸贴领取活动介绍 “盖诺赛克特”纪念磁吸贴领取活动",
       "status": "进行中"
     },
     {
@@ -1184,6 +1136,14 @@
         "not_yet_open": false
       },
       {
+        "name": "宝可梦官方卡牌道馆-南昌（鸭嘴火兽）",
+        "image": "assets/img/shop_868911c3a56ac4c4.webp",
+        "hours": "周一至周日 10:00~22:00",
+        "closed": "以设施的休息日为准",
+        "address": "江西省南昌市红谷滩区庐山南大道369号南昌铜锣湾广场（T.16MALL）LG1层LG1-02、LG1-04商铺",
+        "not_yet_open": false
+      },
+      {
         "name": "宝可梦官方卡牌道馆-宁波（由克希）",
         "image": "assets/img/shop_8bf89d8a579f1d16.webp",
         "hours": "周一至周日 10:00～22:00",
@@ -1442,9 +1402,24 @@
         "grand_gift_note": "非特典卡，为便利贴与伤害指示物收纳盒两件赠品",
         "opened": "2026-04-24",
         "not_yet_open": false
+      },
+      {
+        "name": "宝可梦官方卡牌道馆-珠海（海豚侠-平凡形态）",
+        "image": "assets/img/shop_a6ad53368ed7db38.webp",
+        "hours": "周一至周四、周日 10:00~22:00，周五、周六 10:00~22:30",
+        "closed": "以设施的休息日为准",
+        "address": "广东省珠海市香洲区珠海大道8号华发商都3#楼1层C1018号商铺",
+        "not_yet_open": false
       }
     ],
     "news": [
+      {
+        "title": "“宝可梦官方卡牌道馆-南昌”即将与大家见面",
+        "url": "https://www.pokemon.cn/tcg/campaign/24979.html",
+        "image": "assets/img/card_8f6da88b119faf7b.webp",
+        "category_raw": "Campaign",
+        "date": "2026-12-03"
+      },
       {
         "title": "“宝可梦官方卡牌道馆-珠海”即将与大家见面",
         "url": "https://www.pokemon.cn/tcg/campaign/24968.html",

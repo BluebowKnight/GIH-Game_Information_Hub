@@ -514,3 +514,51 @@ generated_at: 2026-12-03 13:35:14（数据组装时刻；13:22→13:35 脚本运
 图片: 新增 30 张，自动清理过期图片 49 张，现存 238 张，零字节 0 张。
 临时网络错误（不影响结果）: 2 张图片下载超时、bilibili 视频 412、周边商品 5 个子分类分页 404。
 ==============================================================================
+==============================================================================
+[计划内执行] 2026-12-09 15:00 (Asia/Shanghai)
+判定原因: 计划内执行 —— 实际执行时刻 2026-12-09 15:00 周三，计划时刻为每周三 15:00，偏差约 1 分钟（≤30 分钟）。
+刷新范围: 常规周更，完整运行 fetch_data.py（商品一览 / 卡牌资讯 / 赛事 / 官方店铺 / 周边与赛制），图片同步刷新。
+执行耗时: 15:00 启动 -> 15:21 结束（约 21 分钟，图片下载为主）。
+==============================================================================
+  [!] 图片下载失败 https://image.pokemon.com.cn/wp-content/uploads/2025/09/522f486d4d89a91abbcc1bf7...: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>
+  [!] 抓取失败 https://www.bilibili.com/video/BV1xg4y1s7fw/: HTTP Error 412: Precondition Failed
+  [!] 抓取失败 https://www.pokemon.cn/category/goods/home-office/p/2: HTTP Error 404: Not Found
+  [!] 抓取失败 https://www.pokemon.cn/category/goods/clothing-accesoies/p/2: HTTP Error 404: Not Found
+  [!] 抓取失败 https://www.pokemon.cn/category/goods/stationaries/p/2: HTTP Error 404: Not Found
+  [!] 抓取失败 https://www.pokemon.cn/category/goods/food/p/2: HTTP Error 404: Not Found
+  [!] 抓取失败 https://www.pokemon.cn/category/goods/goods-other/p/2: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>
+[safe-delete][SAFE_DELETE_BULK_CONFIRM_REQUIRED] {"count":50,"threshold":50,"scope":"turn","targets":["C:\\GIH\\pokemon-tcg-cn\\assets\\img\\card_c9374371c983866c.webp"],"targetCount":1}
+[1/4] 抓取商品一览 ...
+      -> 40 条商品
+[2/6] 抓取卡牌资讯 ...
+[3/6] 过滤已结束的赛事活动 ...
+      -> 资讯 160 条 | 进行中赛事活动 11（原 58） | 即将开店 5 | 赛制公告 2（取最新 1 条）
+[4/6] 抓取官方赛事结果（冠军卡组）...
+      -> 赛事结果公告 7 条（含卡组 2 条） | 统计到卡组 6 套
+[5/6] 抓取官方店铺 ...
+  [DRAFT-MISSING] 以下道馆已出现在官网店铺页，但 gym_exclusives.json 尚未收录（开业日期/开业特典缺失），请人工补充：
+      - 宝可梦官方卡牌道馆-佛山（功夫鼬）
+      - 宝可梦官方卡牌道馆-南昌（鸭嘴火兽）
+      - 宝可梦官方卡牌道馆-深圳 福田（斑斑马）
+      - 宝可梦官方卡牌道馆-珠海（海豚侠-平凡形态）
+  [STALE-FLAG] 以下道馆在 gym_exclusives.json 中仍标记 not_yet_open（尚未开业），但已出现在官网店铺页（即已开业），请人工把该标记改为 false：
+      - 武汉 江汉（大嘴娃）
+      -> 官方卡牌道馆 35 家（已营业）
+[6/6] 抓取周边新品与赛制说明 ...
+      -> 周边新品 3 条 | 标准赛制标记 ['G', 'H', 'I', 'J'] | 更新日期 2026-11-16
+      -> 近 90 天内商品 27 件（未发售 0 件）
+
+已写入 C:\GIH\pokemon-tcg-cn\data\data.json
+已写入 C:\GIH\pokemon-tcg-cn\data\data.js
+  [OK ] 商品: 27
+  [OK ] 赛事活动: 11
+  [OK ] 官方道馆: 35
+  [OK ] 赛制标记: 4
+--- 执行结果备注 ---
+脚本退出码: 0。
+generated_at: 2026-12-09 15:21:42（Asia/Shanghai，与本次实际执行时刻一致）。
+五栏目: 新品/上新 27 件（周边新品 3 条、资讯 32 条）| 活动/赛事 11 条 | 官方道馆 35 家 | 环境牌组 9 套分析 + 7 条赛事结果（卡组 6 套）| 版本/赛制 标记 G/H/I/J（更新日期 2026-11-16）。五栏目均非空，无 [EMPTY-SECTION]。
+图片: 新增 45 张，自动清理过期图片 49 张，现存 234 张，零字节 0 张。
+临时网络错误（不影响结果）: 1 张图片下载超时、bilibili 视频 412、周边商品 5 个子分类分页 404/超时。
+[safe-delete] 提示: prune_images 触发沙盒批量删除保护（threshold=50），部分过期图片删除被拦截但脚本继续执行，退出码 0；数据与图片均已正常写入。
+人工底稿待维护: gym_exclusives.json 缺 4 家道馆（佛山功夫鼬、南昌鸭嘴火兽、深圳福田斑斑马、珠海海豚侠）；武汉江汉大嘴娃 not_yet_open 应改为 false。
