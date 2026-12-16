@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-09 15:21:42",
-    "generated_date": "2026-12-09",
+    "generated_at": "2026-12-16 15:17:31",
+    "generated_date": "2026-12-16",
     "timezone": "Asia/Shanghai",
     "sources": [
       {
@@ -23,6 +23,55 @@
     ]
   },
   "products": [
+    {
+      "name": "宝可梦集换式卡牌游戏 超级进化 决胜拍档 收藏周边礼盒",
+      "category": "礼盒套装",
+      "release_raw": "2027年1月15日",
+      "release_date": "2027-01-15",
+      "release_ts": 1799942400,
+      "price": "68元/盒",
+      "content": "1. 超群划空 补充包（20张） 1包\n2. 决胜拍档专题包（2张） 1包\n3. 决胜拍档主题卡牌展示框摆件 1个\n※含卡牌展示框、宝可梦立牌、训练家立牌、底座各1个。全14种，每种等比生产，每盒随机封入1种。",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [
+        "展示框"
+      ],
+      "image": "assets/img/product_0b2b90bf1a34743d.webp",
+      "url": "https://www.pokemon.cn/tcg/product/22427.html",
+      "release_status": "upcoming"
+    },
+    {
+      "name": "宝可梦集换式卡牌游戏 超级进化 决胜拍档 对战周边礼盒",
+      "category": "礼盒套装",
+      "release_raw": "2027年1月15日",
+      "release_date": "2027-01-15",
+      "release_ts": 1799942400,
+      "price": "68元/盒",
+      "content": "1. 超群划空 补充包（5张） 3包\n2. 决胜拍档专题包（2张） 1包\n3. 决胜拍档主题艺术卡套（64张） 1套\n※全14种，每种等比生产。每盒随机封入1种。",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [
+        "卡套"
+      ],
+      "image": "assets/img/product_c63f1f2643c7d11b.webp",
+      "url": "https://www.pokemon.cn/tcg/product/22427.html",
+      "release_status": "upcoming"
+    },
+    {
+      "name": "宝可梦集换式卡牌游戏 超级进化 决胜拍档礼盒",
+      "category": "礼盒套装",
+      "release_raw": "2027年1月15日",
+      "release_date": "2027-01-15",
+      "release_ts": 1799942400,
+      "price": "390元/盒",
+      "content": "1. 超群划空 补充包（20张） 6包\n2. 决胜拍档专题包（2张） 6包\n3. 对应款式的宝可梦主题磁吸贴 1个\n4. 对应款式的训练家主题磁吸贴 1个\n5. 对应款式的主题卡牌展示框 1个",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [
+        "磁吸贴",
+        "展示框"
+      ],
+      "image": "assets/img/product_543844115b326627.webp",
+      "url": "https://www.pokemon.cn/tcg/product/22427.html",
+      "release_status": "upcoming"
+    },
     {
       "name": "宝可梦集换式卡牌游戏 朱&紫 璀璨晶耀 皮卡丘专属礼盒",
       "category": "礼盒套装",
@@ -283,165 +332,6 @@
       "image": "assets/img/product_9e4f9c3641137f7f.webp",
       "url": "https://www.pokemon.cn/tcg/product/23939.html",
       "release_status": "released"
-    },
-    {
-      "name": "宝可梦集换式卡牌游戏 补充包 30周年庆典",
-      "category": "补充包",
-      "release_raw": "2026年9月16日",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "18元/包",
-      "content": "6张闪卡\n※卡牌随机封入",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [],
-      "image": "assets/img/product_2baa38233145a24f.webp",
-      "url": "https://www.pokemon.cn/tcg/product/22237.html",
-      "release_status": "released"
-    },
-    {
-      "name": "宝可梦集换式卡牌游戏 30周年庆典 豪华卡组套装 太阳伊布",
-      "category": "构筑卡组",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "99元",
-      "content": "1. 太阳伊布ex卡组 1套\n2. 太阳伊布金属卡组收纳盒（含伤害指示物收纳盒） 1个\n3. 太阳伊布硬币 1个\n4.太阳伊布纸质对战卡垫 1张\n5.纸质伤害指示物 1板\n6.太阳伊布ex卡组玩法说明 1张\n7.30周年庆典 补充包（6张） 2包\n8.玩家入门指南 1张",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "收纳盒",
-        "卡垫",
-        "硬币"
-      ],
-      "image": "assets/img/product_478bb7af279d6e9e.webp",
-      "url": "https://www.pokemon.cn/tcg/product/21608.html",
-      "release_status": "released"
-    },
-    {
-      "name": "宝可梦集换式卡牌游戏 30周年庆典 豪华卡组套装 月亮伊布",
-      "category": "构筑卡组",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "99元",
-      "content": "1. 月亮伊布ex卡组 1套\n2. 月亮伊布金属卡组收纳盒（含伤害指示物收纳盒） 1个\n3. 月亮伊布硬币 1个\n4.月亮伊布纸质对战卡垫 1张\n5.纸质伤害指示物 1板\n6.月亮伊布ex卡组玩法说明 1张\n7.30周年庆典 补充包（6张） 2包\n8.玩家入门指南 1张",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "收纳盒",
-        "卡垫",
-        "硬币"
-      ],
-      "image": "assets/img/product_3dac2a1754fdfaa3.webp",
-      "url": "https://www.pokemon.cn/tcg/product/21608.html",
-      "release_status": "released"
-    },
-    {
-      "name": "宝可梦集换式卡牌游戏 30周年庆典 卡牌展示套套装 甲贺忍蛙ex",
-      "category": "礼盒套装",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "88元",
-      "content": "1.甲贺忍蛙ex闪卡 1张\n2.甲贺忍蛙主题卡牌展示套 1个\n3.30周年庆典 补充包（6张） 3包",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [],
-      "image": "assets/img/product_93bfd32117f10f38.webp",
-      "url": "https://www.pokemon.cn/tcg/product/21608.html",
-      "release_status": "released"
-    },
-    {
-      "name": "宝可梦集换式卡牌游戏 30周年庆典 卡牌展示套套装 仙子伊布ex",
-      "category": "礼盒套装",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "88元",
-      "content": "1.仙子伊布ex闪卡 1张\n2.仙子伊布主题卡牌展示套 1个\n3.30周年庆典 补充包（6张） 3包",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [],
-      "image": "assets/img/product_503d8da141a99a1c.webp",
-      "url": "https://www.pokemon.cn/tcg/product/21608.html",
-      "release_status": "released"
-    },
-    {
-      "name": "宝可梦集换式卡牌游戏 30周年庆典 收藏展示礼盒 太阳伊布ex&月亮伊布ex",
-      "category": "礼盒套装",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "390元",
-      "content": "1. 太阳伊布ex闪卡 1张\n2. 月亮伊布ex闪卡 1张\n3. 白天的欢庆主题冰箱贴 1个\n4. 夜晚的欢庆主题冰箱贴 1个\n5.二连卡牌展示框 1个\n6.30周年庆典 补充包（6张） 15包",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "冰箱贴",
-        "展示框"
-      ],
-      "image": "assets/img/product_334b428130c80fef.webp",
-      "url": "https://www.pokemon.cn/tcg/product/21608.html",
-      "release_status": "released"
-    },
-    {
-      "name": "宝可梦艺术卡套 30周年庆典",
-      "category": "周边道具",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "40元",
-      "content": "艺术卡套64张",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "卡套"
-      ],
-      "image": "assets/img/product_a33a490d34829098.webp",
-      "url": "https://www.pokemon.cn/tcg/product/21608.html",
-      "release_status": "released"
-    },
-    {
-      "name": "宝可梦卡组收纳盒 30周年庆典",
-      "category": "周边道具",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "30元",
-      "content": "卡组收纳盒1个、隔板2块",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "收纳盒"
-      ],
-      "image": "assets/img/product_237a566b16b454a5.webp",
-      "url": "https://www.pokemon.cn/tcg/product/21608.html",
-      "release_status": "released"
-    },
-    {
-      "name": "宝可梦伤害指示物收纳盒 30周年庆典",
-      "category": "周边道具",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "20元",
-      "content": "伤害指示物收纳盒 1个",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "收纳盒"
-      ],
-      "image": "assets/img/product_03117f31d1b73a00.webp",
-      "url": "https://www.pokemon.cn/tcg/product/21608.html",
-      "release_status": "released"
-    },
-    {
-      "name": "宝可梦硬币收藏册 30周年庆典",
-      "category": "周边道具",
-      "release_raw": "2026年9月16日10时起",
-      "release_date": "2026-09-16",
-      "release_ts": 1789488000,
-      "price": "40元",
-      "content": "硬币收藏册 1本",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "硬币"
-      ],
-      "image": "assets/img/product_49cc8731af9e6be8.webp",
-      "url": "https://www.pokemon.cn/tcg/product/21608.html",
-      "release_status": "released"
     }
   ],
   "goods_news": [
@@ -471,6 +361,13 @@
     }
   ],
   "product_news": [
+    {
+      "title": "我俩第一好，默契又可靠！内含决胜拍档专题包的多种礼盒即将发售",
+      "url": "https://www.pokemon.cn/tcg/product/22427.html",
+      "image": "assets/img/card_878fc53179e049ce.webp",
+      "category_raw": "Product",
+      "date": "2026-12-11"
+    },
     {
       "title": "超越极限，划破长空！宝可梦卡牌全新补充包商品“超群划空”即将发售",
       "url": "https://www.pokemon.cn/tcg/product/24995.html",
@@ -687,16 +584,20 @@
       "image": "assets/img/card_793e745b13035c02.webp",
       "category_raw": "Product",
       "date": "2026-05-25"
-    },
-    {
-      "title": "一路同行，此刻欢聚！30周年庆典最初的伙伴特别插画闪卡套装 Vol.2即将发售",
-      "url": "https://www.pokemon.cn/tcg/product/21862.html",
-      "image": "assets/img/card_ed09ba79977c6fe5.webp",
-      "category_raw": "Product",
-      "date": "2026-05-08"
     }
   ],
   "events": [
+    {
+      "title": "宝可梦30周年上海盛典欢庆继续！更多卡牌活动即将开启",
+      "url": "https://www.pokemon.cn/tcg/event/25034.html",
+      "image": "assets/img/card_20a40d786f1f6612.webp",
+      "category_raw": "Event",
+      "date": "2026-12-09",
+      "start_date": "2026-11-28",
+      "end_date": "2027-03-31",
+      "summary": "2026年12月12日—27日期间，在指定活动道馆参加以下任意活动，即可获得“宝可梦30周年上海盛典训练家证”1张。报名及领取奖励需使用“宝可梦卡牌会员”小程序。 1. 进入“宝可梦卡牌会员”小程序，点击“任务”→“特别任务”，找到对应的训练家证领取任务，确认当前任务状态为“已领奖”。 2. 点击右…",
+      "status": "进行中"
+    },
     {
       "title": "一起欢庆吧！特典卡“庆祝开场乐”兑换开启",
       "url": "https://www.pokemon.cn/tcg/event/24951.html",
@@ -728,17 +629,6 @@
       "start_date": "2026-11-26",
       "end_date": "2027-01-31",
       "summary": "事前报名为随机抽选制。 2026年11月26日起 ，训练家可通过“我的”→“排位赛”查看并参与当前赛程中每场活动的随机抽选。活动报名截止后，将随机抽取训练家获得活动优先入场资格。获得活动优先入场资格的训练家需在活动当天到店至工作人员处扫码核销。 当日报名为随机抽选+先到先得。",
-      "status": "进行中"
-    },
-    {
-      "title": "2026宝可梦集换式卡牌游戏官方认证裁判考试面试细则",
-      "url": "https://www.pokemon.cn/tcg/event/24724.html",
-      "image": "assets/img/card_7894cef15a647f9e.webp",
-      "category_raw": "Event",
-      "date": "2026-11-13",
-      "start_date": "2026-11-19",
-      "end_date": "2026-12-10",
-      "summary": "通过面试的训练家，即可获得官方认证裁判资格，并将参与裁判培训。裁判培训相关信息将在面试结果发出后通过邮件通知，请训练家持续关注。 所有通过本次考试获得裁判资格的训练家，将获得2026规则专家徽章1枚。徽章将通过邮寄的形式发放，邮寄时间将另行通过“宝可梦卡牌会员”小程序客服个别通知。",
       "status": "进行中"
     },
     {
@@ -794,17 +684,6 @@
       "start_date": "2026-07-03",
       "end_date": "2026-12-20",
       "summary": "2026宝可梦卡牌高级赛秋季场将于10月24日至11月8日期间举办。为了让更多的训练家能够体验到对战的乐趣，我们将于10月23日起在所有宝可梦官方卡牌道馆举办高级赛期间道馆特别活动。参与还有机会获得高级赛特别礼品。快带上你的家人与朋友们参加吧！ 标准赛制。使用60张卡牌组成的卡组进行对战，奖赏卡为6…",
-      "status": "进行中"
-    },
-    {
-      "title": "一起嗨皮起来吧！全新嗨皮组合登场！和训练家伙伴们，一起嗨皮起来吧！",
-      "url": "https://www.pokemon.cn/tcg/event/24146.html",
-      "image": "assets/img/card_3e9e1290d052b8da.webp",
-      "category_raw": "Event",
-      "date": "2026-10-13",
-      "start_date": "2026-10-16",
-      "end_date": "2026-12-15",
-      "summary": "· 每场比赛第一名的训练家将获得奖赏包1包和嗨皮包3包。 · 获得第二名的训练家将获得嗨皮包2包。 · 获得第三名和第四名的训练家将获得嗨皮包1包。",
       "status": "进行中"
     },
     {
@@ -876,7 +755,7 @@
         "not_yet_open": false
       },
       {
-        "name": "宝可梦官方卡牌道馆-长沙（狠辣椒）",
+        "name": "宝可梦官方卡牌道馆-长沙 天心（狠辣椒）",
         "image": "assets/img/shop_e0a33abdbbb658a1.webp",
         "hours": "周一至周日 10:00～22:00",
         "closed": "以设施的休息日为准",
@@ -1413,6 +1292,20 @@
       }
     ],
     "news": [
+      {
+        "title": "“宝可梦官方卡牌道馆-广州 荔湾（甜舞妮）”即将与大家见面",
+        "url": "https://www.pokemon.cn/tcg/campaign/25125.html",
+        "image": "assets/img/card_0724c4ebe4d3c3e5.webp",
+        "category_raw": "Campaign",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "“宝可梦官方卡牌道馆-厦门”即将与大家见面",
+        "url": "https://www.pokemon.cn/tcg/campaign/25043.html",
+        "image": "assets/img/card_b2a2d1b60cdf9d98.webp",
+        "category_raw": "Campaign",
+        "date": "2026-12-10"
+      },
       {
         "title": "“宝可梦官方卡牌道馆-南昌”即将与大家见面",
         "url": "https://www.pokemon.cn/tcg/campaign/24979.html",
