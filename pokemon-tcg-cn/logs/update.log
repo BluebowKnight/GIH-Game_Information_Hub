@@ -601,3 +601,45 @@ generated_at: 2026-12-09 15:21:42（Asia/Shanghai，与本次实际执行时刻�
   [OK ] 赛制标记: 4
 [safe-delete][SAFE_DELETE_BULK_CONFIRM_REQUIRED] {"count":50,"threshold":50,"scope":"turn","targets":["C:\\GIH\\pokemon-tcg-cn\\assets\\img\\product_15ccaf76ce540e4b.webp"],"targetCount":1}
 --- 结束 ---
+===== 2026-12-23 15:01 (Asia/Shanghai) 计划内执行 · 常规周更 =====
+--- fetch_data.py 完整输出 (退出码 1：prune_images 触发 safe-delete 批量保护 threshold=50，数据正常写入) ---
+[1/4] 抓取商品一览 ...
+      -> 40 条商品
+[2/6] 抓取卡牌资讯 ...
+[3/6] 过滤已结束的赛事活动 ...
+      -> 资讯 160 条 | 进行中赛事活动 8（原 53） | 即将开店 9 | 赛制公告 2（取最新 1 条）
+[4/6] 抓取官方赛事结果（冠军卡组）...
+  [!] 图片下载失败 https://image.pokemon.com.cn/wp-content/uploads/2025/12/20251207233209373.png?au...: <urlopen error _ssl.c:1015: The handshake operation timed out>
+  [!] 抓取失败 https://www.bilibili.com/video/BV1xg4y1s7fw/: HTTP Error 412: Precondition Failed
+      -> 赛事结果公告 7 条（含卡组 2 条） | 统计到卡组 6 套
+[5/6] 抓取官方店铺 ...
+  [DRAFT-MISSING] 以下道馆已出现在官网店铺页，但 gym_exclusives.json 尚未收录（开业日期/开业特典缺失），请人工补充：
+      - 宝可梦官方卡牌道馆-佛山（功夫鼬）
+      - 宝可梦官方卡牌道馆-南昌（鸭嘴火兽）
+      - 宝可梦官方卡牌道馆-深圳 福田（斑斑马）
+      - 宝可梦官方卡牌道馆-珠海（海豚侠-平凡形态）
+  [STALE-FLAG] 以下道馆在 gym_exclusives.json 中仍标记 not_yet_open（尚未开业），但已出现在官网店铺页（即已开业），请人工把该标记改为 false：
+      - 武汉 江汉（大嘴娃）
+      -> 官方卡牌道馆 35 家（已营业）
+[6/6] 抓取周边新品与赛制说明 ...
+  [!] 图片下载失败 https://image.pokemon.com.cn/wp-content/uploads/2025/11/782c74acc02c9738de420be7...: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>
+  [!] 抓取失败 https://www.pokemon.cn/category/goods/home-office/p/2: HTTP Error 404: Not Found
+  [!] 抓取失败 https://www.pokemon.cn/category/goods/clothing-accesoies/p/2: HTTP Error 404: Not Found
+  [!] 抓取失败 https://www.pokemon.cn/category/goods/stationaries/p/2: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>
+  [!] 抓取失败 https://www.pokemon.cn/category/goods/food/p/2: HTTP Error 404: Not Found
+  [!] 抓取失败 https://www.pokemon.cn/category/goods/goods-other/p/2: HTTP Error 404: Not Found
+      -> 周边新品 3 条 | 标准赛制标记 ['G', 'H', 'I', 'J'] | 更新日期 2026-11-16
+      -> 近 90 天内商品 23 件（未发售 10 件）
+
+已写入 C:\GIH\pokemon-tcg-cn\data\data.json
+已写入 C:\GIH\pokemon-tcg-cn\data\data.js
+  [OK ] 商品: 23
+  [OK ] 赛事活动: 8
+  [OK ] 官方道馆: 35
+  [OK ] 赛制标记: 4
+[safe-delete][SAFE_DELETE_BULK_CONFIRM_REQUIRED] {"count":50,"threshold":50,"scope":"turn","targets":["C:\\GIH\\pokemon-tcg-cn\\assets\\img\\product_ec24e30536a6f79f.webp"],"targetCount":1}
+--- 结束 ---
+--- 本次校验 ---
+generated_at=2026-12-23 15:21:52 (北京时间，符合本次执行时刻)
+五栏目: 商品23 / 赛事活动8 / 官方道馆35 / 牌组分析9+结果7(6套) / 赛制G,H,I,J(更新2026-11-16)；均非空，无 EMPTY-SECTION
+图片: 新增51(A) / 自动清理49(D) / 现存234 / 零字节0
