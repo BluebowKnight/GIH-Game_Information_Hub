@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-16 15:17:31",
-    "generated_date": "2026-12-16",
+    "generated_at": "2026-12-23 15:21:52",
+    "generated_date": "2026-12-23",
     "timezone": "Asia/Shanghai",
     "sources": [
       {
@@ -23,6 +23,80 @@
     ]
   },
   "products": [
+    {
+      "name": "Pokémon宝石包 VOL.8",
+      "category": "补充包",
+      "release_raw": "2027年1月15日10时起",
+      "release_date": "2027-01-15",
+      "release_ts": 1799942400,
+      "price": "10元/包",
+      "content": "（内含4张闪卡）",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [],
+      "image": "assets/img/product_f94b7d23b2437cc5.webp",
+      "url": "https://www.pokemon.cn/tcg/product/25063.html",
+      "release_status": "upcoming"
+    },
+    {
+      "name": "超群划空硬币套装",
+      "category": "礼盒套装",
+      "release_raw": "2027年1月15日10时起",
+      "release_date": "2027-01-15",
+      "release_ts": 1799942400,
+      "price": "39元/包",
+      "content": "1. 超群划空 补充包（5张） 3包\n2. 超群划空 精选闪卡 1张\n※随机获得1张。不同编号共30种，每种等比生产。其中RR5种，C/U/R合计25种。 C/U/R为精灵球纹样闪卡或大师球纹样闪卡，生产配比为99:1。\n3. 主题硬币 1枚\n※宝可梦主题硬币与精选闪卡对应，共3种款式。其中2种为普通款，1种为隐藏款，内容相同，仅加工方式不同。2种普通款等比生产，普通款与隐藏款的生产配比为99:1。",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [
+        "硬币"
+      ],
+      "image": "assets/img/product_8a74b8f0e6639451.webp",
+      "url": "https://www.pokemon.cn/tcg/product/23283.html",
+      "release_status": "upcoming"
+    },
+    {
+      "name": "金属挂件套装",
+      "category": "礼盒套装",
+      "release_raw": "2027年1月15日10时起",
+      "release_date": "2027-01-15",
+      "release_ts": 1799942400,
+      "price": "68元",
+      "content": "1. 超级进化宝可梦主题金属挂件 1个\n2. 超群划空 补充包（5张） 5包",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [],
+      "image": "assets/img/product_d7a489139688eee7.webp",
+      "url": "https://www.pokemon.cn/tcg/product/23283.html",
+      "release_status": "upcoming"
+    },
+    {
+      "name": "迷你卡册套装 妙蛙种子&壶壶&时拉比",
+      "category": "礼盒套装",
+      "release_raw": "2027年1月15日10时起",
+      "release_date": "2027-01-15",
+      "release_ts": 1799942400,
+      "price": "68元",
+      "content": "1. 妙蛙种子闪卡 1张\n2. 壶壶闪卡 1张\n3. 时拉比闪卡 1张\n4.超群划空 补充包（5张） 5包\n5.对应主题收藏卡册 1本",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [],
+      "image": "assets/img/product_8e9826c8daa76f02.webp",
+      "url": "https://www.pokemon.cn/tcg/product/23283.html",
+      "release_status": "upcoming"
+    },
+    {
+      "name": "2027宝可梦新春礼盒",
+      "category": "礼盒套装",
+      "release_raw": "2027年1月15日10时起",
+      "release_date": "2027-01-15",
+      "release_ts": 1799942400,
+      "price": "99元",
+      "content": "1. Pokémon宝石包 VOL.8（4张） 3包\n2. 超群划空 补充包（5张） 2包\n3. 宝可梦新春主题冰箱贴 1个\n4. 宝可梦新春主题窗花静电贴 3张",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [
+        "冰箱贴"
+      ],
+      "image": "assets/img/product_baaa0b434ad451a2.webp",
+      "url": "https://www.pokemon.cn/tcg/product/25076.html",
+      "release_status": "upcoming"
+    },
     {
       "name": "宝可梦集换式卡牌游戏 超级进化 决胜拍档 收藏周边礼盒",
       "category": "礼盒套装",
@@ -70,6 +144,36 @@
       ],
       "image": "assets/img/product_543844115b326627.webp",
       "url": "https://www.pokemon.cn/tcg/product/22427.html",
+      "release_status": "upcoming"
+    },
+    {
+      "name": "宝可梦硬币收藏册 超级快龙",
+      "category": "周边道具",
+      "release_raw": "2027年1月15日10时起",
+      "release_date": "2027-01-15",
+      "release_ts": 1799942400,
+      "price": "40元/本",
+      "content": "商品内容 硬币收藏册 1本\n商品材质 纸、乙烯-醋酸乙烯酯共聚物，内含磁铁",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [
+        "硬币"
+      ],
+      "image": "assets/img/product_72b1c481f34244aa.webp",
+      "url": "https://www.pokemon.cn/tcg/product/23283.html",
+      "release_status": "upcoming"
+    },
+    {
+      "name": "宝可梦收藏卡册 Pokémon宝石包 VOL.8 茸茸羊",
+      "category": "周边道具",
+      "release_raw": "2027年1月15日10时起",
+      "release_date": "2027-01-15",
+      "release_ts": 1799942400,
+      "price": "15元",
+      "content": "宝可梦收藏卡册1本（每页1格，共30格）",
+      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
+      "bundled": [],
+      "image": "assets/img/product_f3fc957c38b0411e.webp",
+      "url": "https://www.pokemon.cn/tcg/product/25063.html",
       "release_status": "upcoming"
     },
     {
@@ -162,68 +266,6 @@
       ],
       "image": "assets/img/product_2b734075166faa59.webp",
       "url": "https://www.pokemon.cn/tcg/product/21905.html",
-      "release_status": "released"
-    },
-    {
-      "name": "白焰迸涌硬币套装",
-      "category": "礼盒套装",
-      "release_raw": "2026年11月6日10时起",
-      "release_date": "2026-11-06",
-      "release_ts": 1793894400,
-      "price": "39元/包",
-      "content": "1. 白焰迸涌 补充包（5张） 3包\n2. 白焰迸涌 精选闪卡 1张\n※随机获得1张。不同编号共78种，每种等比生产。其中RR6种，C/U/R 合计72种。 C/U/R 为精灵球纹样闪卡或大师球纹样闪卡，生产配比为99:1。\n3. 主题硬币 1枚\n※宝可梦主题硬币与精选闪卡对应，共3种款式。其中2种为普通款，1种为隐藏款，内容相同，仅加工方式不同。2种普通款等比生产，普通款与隐藏款的生产配比为99:1。",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "硬币"
-      ],
-      "image": "assets/img/product_dd3853d5cea76d0d.webp",
-      "url": "https://www.pokemon.cn/tcg/product/21905.html",
-      "release_status": "released"
-    },
-    {
-      "name": "黑白专题能量套装",
-      "category": "礼盒套装",
-      "release_raw": "2026年11月6日10时起",
-      "release_date": "2026-11-06",
-      "release_ts": 1793894400,
-      "price": "39元/包",
-      "content": "1. “黑雷奔流”/“白焰迸涌”补充包（5张） 3包\n2. 对应属性的黑白专题能量包 1包\n※草、雷、斗、钢属性能量套装封入“黑雷奔流”补充包，火、水、超、恶能量套装封入“白焰迸涌”补充包。\n※黑白专题能量包封入4张对应属性的黑白专题基本能量卡（内含1张闪卡）和1张随机训练家闪卡。",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [],
-      "image": "assets/img/product_4e4581a788f6552b.webp",
-      "url": "https://www.pokemon.cn/tcg/product/22850.html",
-      "release_status": "released"
-    },
-    {
-      "name": "黑白专题 拼图冰箱贴套装（黑）",
-      "category": "礼盒套装",
-      "release_raw": "2026年11月6日10时起",
-      "release_date": "2026-11-06",
-      "release_ts": 1793894400,
-      "price": "39元",
-      "content": "1. 随机宝可梦拼图冰箱贴 1个\n※全78款，其中1款为隐藏款。普通款每款等比生产，普通款与隐藏款的生产配比为99:1。\n2. 黑雷奔流 补充包（5张） 1包",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "冰箱贴"
-      ],
-      "image": "assets/img/product_bb3176df96d9e04a.webp",
-      "url": "https://www.pokemon.cn/tcg/product/23021.html",
-      "release_status": "released"
-    },
-    {
-      "name": "黑白专题 拼图冰箱贴套装（白）",
-      "category": "礼盒套装",
-      "release_raw": "2026年11月6日10时起",
-      "release_date": "2026-11-06",
-      "release_ts": 1793894400,
-      "price": "39元",
-      "content": "1. 随机宝可梦拼图冰箱贴 1个\n※全78款，其中1款为隐藏款。普通款每款等比生产，普通款与隐藏款的生产配比为99:1。\n2. 白焰迸涌 补充包（5张） 1包",
-      "channel": "宝可梦官方旗舰店及线下合作店铺、宝可梦官方卡牌道馆",
-      "bundled": [
-        "冰箱贴"
-      ],
-      "image": "assets/img/product_88e1c90424c52655.webp",
-      "url": "https://www.pokemon.cn/tcg/product/23021.html",
       "release_status": "released"
     },
     {
@@ -361,6 +403,27 @@
     }
   ],
   "product_news": [
+    {
+      "title": "超越极限，划破长空！内含全新补充包“超群划空”的硬币套装及更多商品即将发售！",
+      "url": "https://www.pokemon.cn/tcg/product/23283.html",
+      "image": "assets/img/card_e919ce189e2afb3d.webp",
+      "category_raw": "Product",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "噼啪闪烁，骤然现宝！Pokémon宝石包第八弹即将发售",
+      "url": "https://www.pokemon.cn/tcg/product/25063.html",
+      "image": "assets/img/card_f5764ae996b0dc3b.webp",
+      "category_raw": "Product",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "新春迎鸿运，好礼送吉祥！2027宝可梦新春礼盒即将发售！",
+      "url": "https://www.pokemon.cn/tcg/product/25076.html",
+      "image": "assets/img/card_8bfd524591fce6c3.webp",
+      "category_raw": "Product",
+      "date": "2026-12-18"
+    },
     {
       "title": "我俩第一好，默契又可靠！内含决胜拍档专题包的多种礼盒即将发售",
       "url": "https://www.pokemon.cn/tcg/product/22427.html",
@@ -563,27 +626,6 @@
       "image": "assets/img/card_1aebe9b37fd19ac8.webp",
       "category_raw": "Product",
       "date": "2026-06-01"
-    },
-    {
-      "title": "好物集结，一睹为快更多内含“太晶盛聚”补充包的商品即将发售！",
-      "url": "https://www.pokemon.cn/tcg/product/19699.html",
-      "image": "assets/img/card_2bcf6c48c4e6833a.webp",
-      "category_raw": "Product",
-      "date": "2026-05-25"
-    },
-    {
-      "title": "溢彩流光 璀璨登场伊布“们”的套装礼盒及专属礼盒即将发售",
-      "url": "https://www.pokemon.cn/tcg/product/19731.html",
-      "image": "assets/img/card_fe8fc9763d09388c.webp",
-      "category_raw": "Product",
-      "date": "2026-05-25"
-    },
-    {
-      "title": "太晶集四方，盛会聚九彩！宝可梦卡牌全新补充包商品“太晶盛聚”即将发售！",
-      "url": "https://www.pokemon.cn/tcg/product/21997.html",
-      "image": "assets/img/card_793e745b13035c02.webp",
-      "category_raw": "Product",
-      "date": "2026-05-25"
     }
   ],
   "events": [
@@ -662,28 +704,6 @@
       "start_date": "2026-09-01",
       "end_date": "2026-12-31",
       "summary": "活动举办当日将开放一定数量的现场补录名额。具体名额将根据当日实际来场情况进行调整。现场补录将采取随机抽选的方式，具体抽选方式以各道馆店铺规则为准。 参与且完成“道馆之星 选拔赛”的训练家，可在活动结束后领取2026道馆之星纪念徽章1枚。 在“道馆之星 选拔赛”中获得冠军的玩家，可获得“比克提尼”特别…",
-      "status": "进行中"
-    },
-    {
-      "title": "“2026宝可梦卡牌高级赛秋季场”预赛参赛注意事项",
-      "url": "https://www.pokemon.cn/tcg/event/24383.html",
-      "image": "assets/img/card_7afe65c56931d830.webp",
-      "category_raw": "Event",
-      "date": "2026-10-21",
-      "start_date": "2026-10-24",
-      "end_date": "2026-12-20",
-      "summary": "未获得公开组预赛优先入场资格的战队，也可以在活动当天通过现场排队获得入场参加活动的机会。 少年组及儿童组事前抽选未中选的训练家，也可以在活动当天参与现场补录。 核销（优先入场资格获得战队队长）：10:00～11:00 现场排队报名（随机抽选）：10:00～11:00",
-      "status": "进行中"
-    },
-    {
-      "title": "“2026宝可梦卡牌高级赛秋季场”道馆特别活动",
-      "url": "https://www.pokemon.cn/tcg/event/24186.html",
-      "image": "assets/img/card_7afe65c56931d830.webp",
-      "category_raw": "Event",
-      "date": "2026-10-15",
-      "start_date": "2026-07-03",
-      "end_date": "2026-12-20",
-      "summary": "2026宝可梦卡牌高级赛秋季场将于10月24日至11月8日期间举办。为了让更多的训练家能够体验到对战的乐趣，我们将于10月23日起在所有宝可梦官方卡牌道馆举办高级赛期间道馆特别活动。参与还有机会获得高级赛特别礼品。快带上你的家人与朋友们参加吧！ 标准赛制。使用60张卡牌组成的卡组进行对战，奖赏卡为6…",
       "status": "进行中"
     },
     {
@@ -1293,6 +1313,20 @@
     ],
     "news": [
       {
+        "title": "“宝可梦官方卡牌道馆-广州 番禺（兰螳花）”即将与大家见面",
+        "url": "https://www.pokemon.cn/tcg/campaign/25203.html",
+        "image": "assets/img/card_9ed9554a1777123b.webp",
+        "category_raw": "Campaign",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "“宝可梦官方卡牌道馆-南通”即将与大家见面",
+        "url": "https://www.pokemon.cn/tcg/campaign/25168.html",
+        "image": "assets/img/card_a904747b7f09c93f.webp",
+        "category_raw": "Campaign",
+        "date": "2026-12-16"
+      },
+      {
         "title": "“宝可梦官方卡牌道馆-广州 荔湾（甜舞妮）”即将与大家见面",
         "url": "https://www.pokemon.cn/tcg/campaign/25125.html",
         "image": "assets/img/card_0724c4ebe4d3c3e5.webp",
@@ -1723,7 +1757,7 @@
       {
         "title": "鹏城齐赴会，并肩向顶峰2025年宝可梦深圳大师赛圆满落幕",
         "url": "https://www.pokemon.cn/tcg/event/19873.html",
-        "image": "assets/img/card_d9aa9eef2dc5ae9f.webp",
+        "image": "",
         "date": "2025-12-07",
         "event_name": "鹏城齐赴会，并肩向顶峰2025年宝可梦深圳大师赛",
         "entries": [
